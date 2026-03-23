@@ -1,2 +1,4 @@
 git学习 使用了git init创建本地库
 学习statue指令
+学习使用diff指令
+git diff比较的是工作区和暂存区的差别
